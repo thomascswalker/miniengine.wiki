@@ -1,0 +1,2 @@
+# Requirements
+The renderer uses the Win32 API to display to a window (in Windows, of course). Because of this, some methods and values found in the Application and Framebuffer classes are windows-specific.
