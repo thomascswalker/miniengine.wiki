@@ -8,6 +8,3 @@ The engine is designed to follow a similar API experience to OpenGL but with som
 
 ## Diagram
 ![](https://github.com/thomascswalker/miniengine/blob/cb6d05ebc100012e547d1767e9a5586202f461ef/images/pipeline_diagram.png)
-
-## Application
-The `Application` class handles the main render loop as well as the integration with the Win32 display. 
