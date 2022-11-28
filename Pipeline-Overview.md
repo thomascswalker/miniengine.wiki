@@ -1,5 +1,5 @@
 # Platform
-The engine uses the [https://learn.microsoft.com/en-us/windows/win32/](Win32) API to display to a window (in Windows, of course). Because of this, some methods and values found in the Application and Framebuffer classes are windows-specific.
+The engine uses the [Win32](https://learn.microsoft.com/en-us/windows/win32/) API to display to a window (in Windows, of course). Because of this, some methods and values found in the Application and Framebuffer classes are windows-specific.
 
 At some point in the future I plan to investigate supporting other platforms (Linux, MacOS, etc.)
 
