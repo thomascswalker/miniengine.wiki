@@ -1,0 +1,1 @@
+The `Application` class handles the main render loop as well as the integration with the Win32 display. 
