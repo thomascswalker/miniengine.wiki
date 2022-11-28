@@ -5,3 +5,6 @@ At some point in the future I plan to investigate supporting other platforms (Li
 
 # Renderer steps
 The engine is designed to follow a similar API experience to OpenGL but with some more boiler-plate classes built-in by default.
+
+## Diagram
+![](https://github.com/thomascswalker/miniengine/blob/cb6d05ebc100012e547d1767e9a5586202f461ef/images/pipeline_diagram.png)
